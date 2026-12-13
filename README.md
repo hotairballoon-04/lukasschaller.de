@@ -1,47 +1,22 @@
-# lukasschaller.de — personal website
+# lukasschaller.de
 
-A lightweight, responsive personal portfolio built with plain HTML, CSS and JavaScript. No build step, framework, paid hosting or dependencies required.
+A responsive personal website built with plain HTML, CSS and JavaScript. No build step or framework is required.
 
-## Before publishing: personalise these details
-
-Open `index.html` and review:
-- The contact email (`hello@lukasschaller.de`) — replace it if needed.
-- The GitHub link (`href="#"` on the GitHub line) — replace with your actual profile.
-- The education and experience wording, especially the Cambridge and QuantCo references.
-- The projects and interests — remove or rewrite anything that does not represent you.
-- The `<title>` and meta description if you want different wording.
-
-The `CNAME` file is prefilled with `lukasschaller.de`. Keep it only if this is the exact domain you own and intend to connect. Otherwise replace it with your domain, without `https://` or a trailing slash.
+## Check before publishing
+- Confirm the Cambridge dates and thesis wording.
+- Add the year for the Deutsche Bank Quantitative FX Internship if desired (currently shown simply as “Internship” to avoid guessing).
+- Confirm the LinkedIn profile URL. It is currently set to `https://www.linkedin.com/in/lukas-schaller/`.
+- Confirm the contact email.
+- `CNAME` contains `lukasschaller.de`; change it if your domain differs.
 
 ## Publish with GitHub Pages
-
-1. Sign in to GitHub and create a **new public repository** named `lukasschaller.de` (or any repository name).
-2. Upload all five files from this folder to the repository's root:
-   - `index.html`
-   - `style.css`
-   - `script.js`
-   - `CNAME`
-   - `README.md`
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then click **Save**.
-6. GitHub will publish the site at `https://YOUR-USERNAME.github.io/REPOSITORY/`.
-
-### Connect your own domain
-
-1. In **Settings → Pages → Custom domain**, enter your domain (for example `lukasschaller.de`) and save.
-2. At your domain registrar, change the DNS records to the values currently recommended in GitHub's documentation. For an apex/root domain, GitHub Pages normally uses four A records pointing to GitHub Pages IP addresses; `www` can use a CNAME pointing to `YOUR-USERNAME.github.io`. Check the current official list before changing DNS:
+1. Create a public GitHub repository.
+2. Upload `index.html`, `style.css`, `script.js`, `CNAME` and `README.md` to the repository root.
+3. Open **Settings → Pages**.
+4. Select **Deploy from a branch**, branch **main**, folder **/(root)**, then save.
+5. Under **Custom domain**, enter `lukasschaller.de`.
+6. At your registrar, configure the DNS records from GitHub's current documentation:
    https://docs.github.com/pages/configuring-a-custom-domain-for-your-github-pages-site
-3. If you want both `lukasschaller.de` and `www.lukasschaller.de`, configure both as described by GitHub. Avoid keeping a registrar-level URL redirect to the old Google Sites address.
-4. Back in **Settings → Pages**, enable **Enforce HTTPS** once GitHub has finished issuing the certificate. DNS propagation and certificate setup can take some time.
+7. Once DNS and the certificate are ready, enable **Enforce HTTPS**.
 
-## Updating the site
-
-Edit the files locally or directly on GitHub. Commit/push the changes to `main`; GitHub Pages will deploy the updated site automatically.
-
-## Notes
-
-- This is a static website. It does not need a database or server-side code.
-- GitHub Pages is free for public repositories on GitHub Free.
-- The Google Fonts import in `style.css` is optional. If you prefer no external font request, remove the `@import` line; the page will fall back to Georgia and Arial.
-- Add a real `impressum.html` and `datenschutz.html` if you use the site publicly and German legal requirements apply. Consider having the legal text checked for your situation.
+Do not remove MX records if you use email on the domain. Disable any old URL-forwarding rule to Google Sites when switching the domain to GitHub Pages.
